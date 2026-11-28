@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- 规则信息全部出仓至 `docs/handbook/qtrecurit/rules.md`：轨道与序列、考核分层、无前置筛选、三级漏斗、选题制、直通与逆向导流；`training-base.md` 只留定位与阶段目标，`index.md` 当前状态删轨道与序列定义，`product.md` 阶段一的两条定义改为指针
+- 规则信息全部出仓至手册按主题分解的 `docs/handbook/qtrecurit/tracks.md`（轨道、序列与考核分层）与 `funnel.md`（漏斗与准入）；`training-base.md` 只留定位与阶段目标，`index.md` 当前状态删轨道与序列定义，`product.md` 阶段一的两条定义改为指针
 - 删除招聘侧阶段目标第 3 条「明确教学实习的录取规则」——不再跟踪教学实习通过后的去向
 - 招聘规则信息出仓：`training-base.md` 删掉题目全文、分成规则、审议主体与教学实习六条细则，只留三级漏斗结构与阶段目标；规则改指官网 `/positions/assessment` 与档案正本 `data/profile/qtrecurit/assessment.md`
 - 过时信息清理：`index.md` 删「执行条款」节（考核标准与周期均为规则）、「招聘信息已迁至 site」去「看板」（看板已下线）；`product.md` 删「选题制前置筛选：以课题申请与实际产出代替问卷与笔试」（问卷流程与笔试均已废）

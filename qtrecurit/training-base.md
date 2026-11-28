@@ -4,7 +4,7 @@
 
 招聘已并入课堂体系：实训基地是招聘的承载。招聘解决人才培养问题，高度情境化、与公司绑定；教学更通用朴实，两者管理上分开、内部统一标准。
 
-规则不在本文件：轨道与序列、考核分层、漏斗与准入见 `docs/handbook/qtrecurit/rules.md`；题目、评分与教学实习细则见招聘官网 `/positions/assessment`，档案正本见 `data/profile/qtrecurit/assessment.md`。
+规则不在本文件：轨道、序列与考核分层见 `docs/handbook/qtrecurit/tracks.md`，漏斗与准入见 `docs/handbook/qtrecurit/funnel.md`；题目、评分与教学实习细则见招聘官网 `/positions/assessment`，档案正本见 `data/profile/qtrecurit/assessment.md`。
 
 ## 招聘侧阶段目标
 
